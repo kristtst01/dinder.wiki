@@ -110,5 +110,3 @@ Connects Dinder’s meal planner directly to real grocery partners for one-click
 - Adds measurable cost and sustainability benefits  
 
 ---
-
-> _“From swipe to supper — Dinder makes meal planning and grocery shopping seamless.”_
