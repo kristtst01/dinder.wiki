@@ -124,13 +124,69 @@ The weekly planner is where **swiped or selected recipes** are transformed into 
 
 ---
 
-### 🧠 Optimization Engine (Concept)
-> *Goal:* minimize total cost while satisfying dietary and ingredient-reuse constraints.
+# 3. 🛒 Grocery Integration
 
-**Inputs:**  
-- Selected or liked recipes  
-- Pantry items  
-- Budget limit, dietary constraints, allergens  
-- Ingredient prices (via grocery API)
+## Overview
+The Grocery Integration connects Dinder’s weekly meal planner to real grocery services so users can **order all ingredients with one click**.  
+The goal is to make grocery shopping effortless, cost-transparent, and directly linked to a user’s optimized meal plan.
 
-**Objective Function (simplified):**
+---
+
+## Objectives
+- Automatically create a **complete grocery list** from the user’s weekly plan  
+- Ensure the list meets **budget and dietary goals**  
+- Allow users to **review and confirm** items before checkout  
+- Enable **direct ordering** through partners such as Oda (and later other retailers)  
+- Provide **price visibility** and help users make cost-efficient choices  
+
+---
+
+## Core Features
+
+### 🧾 1. Grocery List Generation
+- Combine ingredients from all selected recipes  
+- Detect duplicates and adjust for serving sizes  
+- Merge overlapping ingredients (e.g., two recipes both using onions)  
+- Categorize items by grocery section (produce, dairy, dry goods, etc.)  
+
+### 💰 2. Budget Tracking
+- Estimate total weekly grocery cost  
+- Show whether the plan is within, near, or over the user’s defined budget  
+- Provide an editable list so users can remove or swap expensive items  
+- Visual indicators for cost (🟩 within, 🟧 near, 🟥 over)
+
+### 🌍 3. Retailer Integration
+- Allow checkout through partner grocery services  
+- Start with **Oda** integration (via deeplink or partnership API)  
+- Support export of grocery list (PDF, CSV) for users outside supported regions  
+- Long-term: multiple retailers with price comparison  
+
+### ♻️ 4. Ingredient Reuse & Substitutions
+- Highlight recipes that reuse ingredients already planned or in the pantry  
+- Suggest substitutes when items are unavailable, cheaper, or fit better with diet goals  
+- Tag eco-friendly or local alternatives where applicable  
+
+### 🔔 5. User Interaction
+- “Review and Order” page showing summary, total cost, and substitutions  
+- Option to lock or remove specific items before checkout  
+- Notifications if prices change or items become unavailable  
+
+---
+
+## Extended Goals
+- **Dynamic pricing:** real-time price updates from retailers  
+- **Compare retailers:** show potential savings if ordering from another store  
+- **Smart refill reminders:** detect recurring items and suggest automatic restock  
+- **Promotions & coupons:** integrate partner offers or sponsored items  
+- **Sustainability tracking:** show estimated CO₂ or waste savings from optimized plans  
+
+---
+
+## Value
+- Saves users time by eliminating manual grocery planning  
+- Strengthens partnerships with grocery retailers  
+- Enables new revenue streams (affiliate, sponsorships, commissions)  
+- Adds a measurable sustainability and budget-efficiency component  
+
+---
+
