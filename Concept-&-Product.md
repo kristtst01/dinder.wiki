@@ -101,7 +101,7 @@ Dinder sits at the intersection of **foodtech**, **AI**, and **eco-conscious liv
 ---
 
 ## 🧩 Links
-- [**Home**](./Home.md)  
+- [**Home**](./wiki)  
 - [**Technical Design**](./Technical.md)  
 - [**Business Model**](./Business.md)
 
