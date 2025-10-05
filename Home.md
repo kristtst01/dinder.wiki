@@ -10,7 +10,7 @@ When the plan is ready, users can **send it directly to grocery delivery service
 | Page | Description |
 |------|--------------|
 | [**Concept & Product**](./Concept-&-Product) | Defines what Dinder is, who it’s for, and the user journey |
-| [**Technical**](./Technical.md) | System design, data model, and optimization logic |
+| [**Features**](./Technical) | Defines the application's features |
 | [**Business**](./Business.md) | Revenue model, partnerships, and sustainability |
 | [**Collaboration**](./Collaboration.md) | Roles, workflow, and contribution guidelines |
 | [**Design & UX**](./Design.md) | Visual identity, user experience, and app interface |
