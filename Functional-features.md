@@ -1,5 +1,11 @@
 # ⚙️ Functional Features
 
+## 📑 Table of Contents
+- [🍳 Recipe Discovery](#-recipe-discovery)
+- [🗓️ Weekly Meal Planner](#️-weekly-meal-planner)
+- [🛒 Grocery Integration](#-grocery-integration)
+- [👥 Community Hub](#-community-hub)
+
 ---
 
 ## 🍳 Recipe Discovery
@@ -110,3 +116,52 @@ Connects Dinder’s meal planner directly to real grocery partners for one-click
 - Adds measurable cost and sustainability benefits  
 
 ---
+
+## 👥 Community Hub
+The Community Hub is where Dinder connects people — making cooking social, fun, and inspiring.
+
+### Core Capabilities
+- Central feed showing activity from followed creators and friends  
+- Like, comment, and share recipes within the app  
+- Follow other users to see their weekly meal plans and cooking habits  
+- Tag friends in recipes or plans (“Cooking this with @maria”)  
+
+**Groups & Shared Planning**
+- Family or roommate groups can share meal plans  
+- Shared grocery lists with synced changes  
+- Assign recipes to different people in the household  
+
+**Challenges & Events**
+- Weekly or monthly themed events:
+  - “Low Waste Week”  
+  - “Under 400 NOK Challenge”  
+  - “5 Ingredients Only”  
+- Users can join, post progress, and share results  
+- Winners highlighted on the homepage or in newsletters  
+
+**Achievements & Badges**
+- Reward consistent or creative users:
+  - 🥇 “Budget Hero”  
+  - 🌿 “Sustainability Star”  
+  - 🍝 “Top Chef of the Week”  
+- Badges shown on user profiles and in feed  
+
+**Social Features**
+- Option to make profile public or private  
+- Share meal plans via link or social media  
+- Save other users’ meal plans as templates  
+
+### Extended Goals
+- Community voting for featured recipes  
+- In-app messaging or “Cook Together” mode  
+- Location-based discovery (see trending recipes nearby)  
+- Creator-led live cooking sessions or events  
+
+### Value
+- Builds loyalty through social connection  
+- Turns Dinder into a living ecosystem — not just a tool  
+- Encourages creativity, collaboration, and user retention  
+
+---
+
+> _“Cooking is better together — Dinder connects people through food.”_
